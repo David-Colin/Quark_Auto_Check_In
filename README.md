@@ -306,6 +306,7 @@ GitHub Actions 的计划任务可能延迟数分钟到数十分钟，这是平�
 - [@Spectrollay](https://github.com/Spectrollay) — 优化签到工作流与自动化逻辑（[#1](https://github.com/Liu8Can/Quark_Auot_Check_In/pull/1)）
 - [@haozihong](https://github.com/haozihong) — 将保活提交迁移至独立分支，保持主分支历史整洁（[#4](https://github.com/Liu8Can/Quark_Auot_Check_In/pull/4)）
 - [@HSSkyBoy](https://github.com/HSSkyBoy) — 优化签到流程结构与按日期缓存机制（[#16](https://github.com/Liu8Can/Quark_Auot_Check_In/pull/16)）
+- [@David-Colin](https://github.com/David-Colin) — 实测并整理 macOS + Android 11 + mitmproxy + Frida 的证书绑定绕过抓包流程，重写抓包章节与常见问题（解决新版夸克 `ssl handshake failed` 抓不到包的问题）
 
 📧 联系邮箱：[liucan01234@gmail.com](mailto:liucan01234@gmail.com)
 
