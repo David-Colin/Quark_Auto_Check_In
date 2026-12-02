@@ -4,6 +4,9 @@
 
 通过 GitHub Actions 自动完成夸克网盘每日签到并领取空间奖励，支持单账号和多账号。
 
+> 💡 **抓包老是失败？** 新版夸克对 `drive-m.quark.cn` 做了证书绑定（SSL Pinning），仅装系统证书无法抓包。这里有一份 **macOS + Android 模拟器实测跑通的完整抓包流程**（含 Frida 绕过、CA 安装、URL 抓取、Secret 配置）：
+> **[📖 CAPTURE_GUIDE_MAC.md — 夸克签到抓包完整指南（实测验证版）](CAPTURE_GUIDE_MAC.md)**
+
 ## 🚀 功能
 
 - 北京时间每天约 **09:00** 执行签到，**13:00** 进行失败兜底。
